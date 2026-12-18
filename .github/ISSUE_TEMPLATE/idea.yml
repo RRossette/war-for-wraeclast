@@ -1,0 +1,11 @@
+name: Idea / Ideia
+description: Something the site or the bot should do / Algo que o site ou o bot deveria fazer
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Sua ideia
+      description: What would you like, and how would it help in the war? / O que você gostaria e como ajudaria na guerra?
+    validations:
+      required: true

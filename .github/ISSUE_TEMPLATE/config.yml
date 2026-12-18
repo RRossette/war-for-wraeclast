@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Open the map / Abrir o mapa
+    url: https://poe2.dravion.app/?ref=github
+    about: The live War for Wraeclast map / O mapa ao vivo da Guerra de Wraeclast
+  - name: Add the Discord bot / Adicionar o bot ao Discord
+    url: https://poe2.dravion.app/en/discord?ref=github
+    about: War, castle, player and price commands in your server / Comandos de guerra, castelo, jogador e preço no seu servidor

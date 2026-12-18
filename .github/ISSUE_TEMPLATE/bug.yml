@@ -1,0 +1,26 @@
+name: Bug report / Relatar um bug
+description: Something on the site or in the bot is wrong / Algo no site ou no bot está errado
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: What you expected and what you saw instead. / O que você esperava e o que apareceu.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Page or command / Página ou comando
+      placeholder: https://poe2.dravion.app/en/prices or /castle
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device / Dispositivo
+      options: [Desktop / Computador, Phone / Celular, Tablet, Discord]
+  - type: textarea
+    id: shot
+    attributes:
+      label: Screenshot (optional) / Print (opcional)
+      description: Please hide other players' names if you prefer. / Se preferir, esconda nomes de outros jogadores.
