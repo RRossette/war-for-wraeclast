@@ -6,15 +6,15 @@
 
 **The live map of the faction war in Path of Exile 2: Conquerors of Wraeclast.**
 
-Every castle, every capture, every Blood Moon, updated every 5 minutes, plus prices, farm rankings and a Discord bot.
+Every castle, every capture, every Blood Moon, updated every 5 minutes, plus prices, farm rankings, a league guide, a stream overlay and a Discord bot.
 
-[**Open the map →**](https://poe2.dravion.app/en?ref=github) &nbsp;·&nbsp; [Add the Discord bot](https://poe2.dravion.app/en/discord?ref=github) &nbsp;·&nbsp; [Português](README.pt-BR.md)
+[**Open the map →**](https://poe2.dravion.app/en?ref=github) &nbsp;·&nbsp; [Add the Discord bot](https://poe2.dravion.app/en/discord?ref=github) &nbsp;·&nbsp; [Stream overlay](https://poe2.dravion.app/en/streamers?ref=github) &nbsp;·&nbsp; [Português](README.pt-BR.md)
 
 [![GitHub stars](https://img.shields.io/github/stars/rrossette/war-for-wraeclast?style=social)](https://github.com/rrossette/war-for-wraeclast/stargazers)
 ![Free, no ads](https://img.shields.io/badge/free-no%20ads-b08550)
-![English and Portuguese](https://img.shields.io/badge/languages-EN%20%7C%20PT--BR-b08550)
+![English, Portuguese and Chinese](https://img.shields.io/badge/languages-EN%20%7C%20PT--BR%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-b08550)
 
-<img src="assets/map.png" alt="The war map: castles of the three factions linked like a passive tree" width="100%">
+<img src="assets/map.png" alt="The war map: castles of the three factions on an illustrated parchment" width="100%">
 
 </div>
 
@@ -22,24 +22,39 @@ Every castle, every capture, every Blood Moon, updated every 5 minutes, plus pri
 
 | | |
 |---|---|
-| 🗺️ **Live war map** | All castles of the league drawn like the passive tree, colored by faction, with owners, strength, commanders and history. Filters, search, territories, minimap, keyboard shortcuts. |
-| ⏪ **Replay** | Watch the whole war unfold, capture by capture. |
-| ⚔️ **Factions** | Ezomyte, Maraketh and Karui side by side, a short quiz to pick yours, and a live war plan: weak rivals on your border and your castles at risk. |
-| 💰 **Prices** | Every item poe.ninja tracks, grouped like poe.ninja, with icons, a type filter, your own watch list and price history recorded hourly. |
-| 🌾 **Farm** | Which league mechanic is worth running right now, ranked by what its loot actually trades for. |
-| 📰 **News** | Official Grinding Gear Games announcements, in Portuguese when GGG publishes one. |
-| 🏆 **Ranking** | Top players and faction standings. |
+| 🗺️ **Live war map** | Every castle of the league on an illustrated parchment, colored by faction, with owner, strength, commanders, time held and history. Strength rings, key castles, a front line, a capture-age layer, filters, search, a minimap, keyboard shortcuts, and buttons to turn and flip the map to match your in-game Atlas. |
+| 🎯 **Briefing** | Pick your side and get three suggested moves: the weakest rival to attack, your castle to protect and the key castle to reinforce. One button jumps to the weakest castle on the front. |
+| 📜 **Battle feed** | Captures, sieges and Blood Moons as they happen, with filters and how long each lasted. |
+| ⏪ **Replay** | The whole war, capture by capture: last 24 h, 7 days, 30 days or everything, at up to 15× speed. |
+| ⚔️ **Factions** | The three factions side by side, a quiz to pick yours, players and front-line castles per faction, and charts of the war over time. |
+| 🏆 **Ranking** | Top players, faction standings and a sortable table of every castle. |
+| 💰 **Prices** | Every item poe.ninja tracks, grouped by category, with icons, your own watch list, price alerts and hourly history. |
+| 🌾 **Farm** | Which league mechanic is worth running right now, ranked by what its loot trades for. |
+| 📖 **Guide** | The league from the start to Sevira, with the source of every tip. |
+| 🎥 **Stream overlay** | A score bar, mini map or full panel for OBS and Streamlabs, with a transparent background and capture pop-ups. |
 | 🤖 **Discord bot** | `/war`, `/castle`, `/player`, `/price`, `/watch`… plus capture and news announcements in the channel your server picks. |
-| 🌐 **Two languages** | English and Brazilian Portuguese, on every page and in the bot. |
-| 📱 **Any screen** | Phone, tablet, desktop, ultrawide. |
+| 🌐 **Three languages** | English, Brazilian Portuguese and Simplified Chinese, switched with the flags in the header. |
+| 📱 **Any screen** | Phone, tablet, desktop and ultrawide, and it installs as an app that opens offline with the last data it saw. |
 
 <table>
 <tr>
-<td width="50%"><img src="assets/factions.png" alt="Factions page"></td>
-<td width="50%"><img src="assets/prices.png" alt="Prices page"></td>
+<td width="50%"><img src="assets/welcome.png" alt="Welcome window: pick your side"></td>
+<td width="50%"><img src="assets/map-castle.png" alt="A castle opened on the map"></td>
+</tr>
+<tr>
+<td><img src="assets/charts.png" alt="Charts of the war over time"></td>
+<td><img src="assets/ranking.png" alt="Sortable table of every castle"></td>
+</tr>
+<tr>
+<td><img src="assets/factions.png" alt="Factions page"></td>
+<td><img src="assets/prices.png" alt="Prices page"></td>
 </tr>
 <tr>
 <td><img src="assets/farm.png" alt="Farm ranking"></td>
+<td><img src="assets/streamers.png" alt="Stream overlay builder"></td>
+</tr>
+<tr>
+<td><img src="assets/map-zh.png" alt="The map in Chinese"></td>
 <td><img src="assets/discord.png" alt="Discord bot page"></td>
 </tr>
 </table>
@@ -56,11 +71,11 @@ Every castle, every capture, every Blood Moon, updated every 5 minutes, plus pri
 
 ## Ideas, bugs, questions
 
-Open an [issue](../../issues/new/choose): bug reports and feature ideas are welcome. If the site helps you in the war, a ⭐ helps it reach more players.
+Use the **Feedback** button at the bottom of the site, or open an [issue](../../issues/new/choose). Several features came straight from player suggestions, like turning the map to match the in-game Atlas. If the site helps you in the war, a ⭐ helps it reach more players.
 
 ## Privacy
 
-No accounts, no ads, no cookies, no trackers. Your castle, watch list and notes stay in your browser. Visit counts come from the server log, with addresses cut to their network before they are written.
+No accounts, no ads, no cookies, no trackers. Your side, castle, watch list and notes stay in your browser. Visit counts come from the server log, with addresses cut to their network before they are written.
 
 ## About the code
 
